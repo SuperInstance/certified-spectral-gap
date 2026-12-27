@@ -7,7 +7,7 @@
 - Cheeger (normalized Laplacian): h²/2 ≤ λ₂ ≤ 2h, applied to the *enclosed* λ₂ interval, so bounds inherit the certificate.
 - Gershgorin whole-spectrum enclosure included.
 
-## Worked example (measured, ProArt)
+## Worked example (measured, ProArt + Thor identical)
 ```
 Cycle C20: lambda2 enclosed in [0.04894348370484633, 0.04894348370484654], exact 1-cos(2pi/20)=0.048943; Cheeger h in [0.0245, 0.3129]; certified_connected=true. K8 lambda2=8/7 enclosed; disconnected graph not certified.
 ```
