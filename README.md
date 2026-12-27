@@ -22,4 +22,20 @@ SCOUTING.md second lane (crates.io verified 2026-12-27): no external cheeger/gra
 ## Synergy
 Certificates-and-honesty programme (SCOUTING #5 mixing certificates is the direct sequel: λ₂ enclosure → t_mix bound). Siblings in multivalued-logic README.
 
+## Not this? Look next
+
+- Need the spectrum of a *Cayley graph from permutation generators*, with exact closed forms? Use [spectral-cayley](https://github.com/SuperInstance/spectral-cayley). This crate certifies λ₂ of a general graph's normalized Laplacian with a residual enclosure; it knows no group structure.
+- Need diffusion/heat flow or sheaf Laplacians (L=δᵀδ, stalks)? Use [coboundary-core](https://github.com/SuperInstance/coboundary-core); here the output is a certificate (`EigenCertificate::verify` by matvec), not a flow.
+- Need large sparse eigensolving? Dense power iteration only; slow when λ₂≈λ₃ and the residual honestly widens. `certified_connected=false` means "cannot certify", not "disconnected" — do not invert it.
+
+## Goes with
+
+Recipe: adjacency `&[Vec<f64>]` → `spectral_gap_certificate(adj, iters)` → enclosed λ₂ → Cheeger bounds h∈[λ₂/2, √(2λ₂)] → mixing-time reasoning; hand the enclosure to [conservation-core](https://github.com/SuperInstance/conservation-core) diffusion to price how fast a conserved budget mixes. Anyone can re-verify with matvecs only — that is the handoff format.
+
+## Help improve / expand
+
+- Sparse/Lanczos path preserving the residual-certificate contract: done when C₂₀/K₈ enclosures still contain the exact λ₂ and `verify` needs no solver trust.
+- Mixing-time certificate from the λ₂ enclosure (t_mix bound): state constants, test on cycle/complete graphs against known values.
+- Report any graph where the enclosure excludes the true λ₂ — that falsifies the certificate claim.
+
 MIT. Zero dependencies.
