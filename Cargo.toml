@@ -1,0 +1,14 @@
+[package]
+name = "certified-spectral-gap"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Certified spectral gaps: residual eigenvalue enclosures and Cheeger bounds emitted as checkable certificates"
+repository = "https://github.com/SuperInstance/certified-spectral-gap"
+homepage = "https://github.com/SuperInstance/certified-spectral-gap"
+documentation = "https://docs.rs/certified-spectral-gap"
+keywords = ["spectral-gap","cheeger","certificates","graph-laplacian"]
+categories = ["science","algorithms"]
+readme = "README.md"
+
+[dependencies]
